@@ -1,0 +1,18 @@
+{
+  "id": "gym-plan",
+  "name": "Gym Plan",
+  "short_name": "Gym Plan",
+  "description": "A six-week fat-loss and strength block: lifting, cardio, yoga and stretching.",
+  "lang": "en-AU",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EBEDD5",
+  "theme_color": "#EBEDD5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Full-bleed square so iOS and Android can round or mask it. The orb stays inside the central safe zone. -->
+  <defs>
+    <radialGradient id="haze" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3D787A" stop-opacity=".55"/>
+      <stop offset=".6" stop-color="#3D787A" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#3D787A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="44%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#F0A35E"/>
+      <stop offset=".45" stop-color="#E4873A"/>
+      <stop offset="1" stop-color="#E2593B"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#1B1B12"/>
+  <circle cx="256" cy="256" r="230" fill="url(#haze)"/>
+  <circle cx="256" cy="256" r="132" fill="url(#orb)" filter="url(#soft)"/>
+  <rect width="512" height="512" filter="url(#grain)" opacity=".12" style="mix-blend-mode:screen"/>
+</svg>
