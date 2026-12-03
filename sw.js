@@ -3,7 +3,7 @@
    Requests are answered from the cache straight away and refreshed in the
    background, so a new version shows up the next time the app is opened.
    Bump VERSION when files are added or removed from SHELL. */
-const VERSION = 'gym-plan-v2';
+const VERSION = 'gym-plan-v3';
 const SHELL = [
   './',
   'index.html',
